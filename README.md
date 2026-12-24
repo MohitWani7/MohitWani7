@@ -22,7 +22,7 @@ I study Data Science + Finance at the University of Illinois Urbana-Champaign (C
 
 ## Data analytics projects
 
-Coursework from the Global Career Accelerator (2026), using course datasets.
+Coursework from the Global Career Accelerator (2026), using course datasets. Code: [analytics-portfolio](https://github.com/MohitWani7/analytics-portfolio)
 
 **Intel device reuse** (SQL)
 - Joined device and impact tables covering about 600,000 records, then compared savings by device type, age, and region
