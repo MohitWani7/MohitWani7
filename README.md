@@ -20,6 +20,22 @@ I study Data Science + Finance at the University of Illinois Urbana-Champaign (C
 **NLP for financial news** (2024)
 - Studied sentiment analysis on stock market news in Python at Inspirit AI
 
+## Data analytics projects
+
+Coursework from the Global Career Accelerator (2026), using course datasets.
+
+**Intel device reuse** (SQL)
+- Joined device and impact tables covering about 600,000 records, then compared savings by device type, age, and region
+- Found that devices 7+ years old saved about 2.5x as much energy per unit as newer ones, but made up only about 3% of the program
+- The dataset was built for the course to mirror Intel's data, so results are illustrative
+
+**Grammys website analytics** (Python, pandas, Plotly)
+- Compared traffic, pages per session, bounce rates, and audience segments before and after the Recording Academy split its website
+- Bounce rate was 41.58% on the combined site, compared with 40.16% for Grammy.com and 33.67% for the Recording Academy site after the split
+
+**Seven more SQL case studies**
+- Game revenue, food delivery orders, startup funding, construction demand and weather, London transit, NBA performance, and YouTube trends
+
 ## Other builds
 
 **NexSteps** (2025)
@@ -33,7 +49,7 @@ I study Data Science + Finance at the University of Illinois Urbana-Champaign (C
 
 ## Tools
 
-- **Data:** Python, SQL, Excel, Google Colab
+- **Data:** Python (pandas, Plotly), SQL, Excel, Google Colab, Jupyter
 - **Machine learning:** random forests, time series forecasting, sentiment analysis
 - **AI and design:** prompt engineering, AI research tools, Figma
 - **Certifications:** Python and Data, Querying Data (SQL), AI Professional Skills (Global Career Accelerator)
