@@ -33,6 +33,10 @@ Coursework from the Global Career Accelerator (2026), using course datasets. Cod
 - Compared traffic, pages per session, bounce rates, and audience segments before and after the Recording Academy split its website
 - Bounce rate was 41.58% on the combined site, compared with 40.16% for Grammy.com and 33.67% for the Recording Academy site after the split
 
+**Mars rover weather** (Python, pandas, Plotly)
+- Cleaned 1,894 days of rover weather data and compared monthly temperature and pressure cycles
+- Identified the planet as Mars from its 687-day year. Completed with AI assistance
+
 **Seven more SQL case studies**
 - Game revenue, food delivery orders, startup funding, construction demand and weather, London transit, NBA performance, and YouTube trends
 
